@@ -1,26 +1,26 @@
 {
-  "checked_at_utc": "2026-12-05T06:13:44Z",
+  "checked_at_utc": "2026-12-05T15:43:10Z",
   "source_url": "https://panahon.gov.ph/?trg=iframe&req=public-alerts.gfa",
   "coverage": "All active PAGASA General Flood Advisories intersecting Luzon or Cebu",
   "advisories": [
     {
-      "identifier": "2d42b8a7-4f82-4ea9-898b-fe9016db516f",
+      "identifier": "6b2515d7-4fe0-424c-91fa-5da6b1c173bc",
       "severity": "FINAL",
       "areas": [
-        "Quezon"
+        "Palawan"
       ],
       "all_areas": [
-        "Quezon"
+        "Palawan"
       ],
-      "message": "Under present weather conditions, At 3:00 AM today, the Low Pressure Area (LPA) was estimated based on all available data at 285 km West of Puerto Princesa City, Palawan (10.2\u00b0N, 116.2\u00b0E). Easterlies affecting the rest of the country.  \nThe 12-hour rainfall forecast is Light rains or thunderstorms.  \nWATERCOURSES NO LONGER TO BE AFFECTED :  \n\n + **Quezon** - Rivers and its tributaries particularly Upper Umiray, Lower Bolbok (Lawaya), Malaking-Ilog, Iyam, Macalelon, Catanauan, Silongin Lagda, Pagsanjan, Yabahaan, Bigol, Guinhalinan, Vinas, Calauag, Pandanan, Sta. Lucia, Lugan Malaybalay, Maapon, Bucal (Lalangan), Lakayat, Tignoan, Agos, Anibawan (Polilio Island) and Upper Kilbay - Catabangan.  \n",
+      "message": "Under present weather conditions, Easterlies affecting the country.  \nThe 12-hour rainfall forecast is Light rains.  \nWATERCOURSES NO LONGER TO BE AFFECTED :  \n\n + **Palawan** - Rivers and its tributaries particularly Abongan, Lian, Barbakan, Rizal, Caramay, Langogan, Babuyan, Bacungan, Iwahig Penal, Inagauan, Aborlan, Malatgao, Apurauan, Baton-Baton, Aramaywan, Ihawig, Panitian, Pulot, Lamakan, Kinlugan, Eraan, Tiga Plan, Malabangan, Ilog, Bansang, Conduaga, Culasian, Iwahig (Brookes), Okayan, Canipaan and Busuanga, Coron.  \n",
       "instruction": "With this development and unless significant rain occurs, this is the final general flood advisory for this event.",
-      "issued_at": "2026-12-05 05:11:20",
-      "valid_until": "2026-12-05 17:11:20",
+      "issued_at": "2026-12-05 16:54:08",
+      "valid_until": "2026-12-06 04:54:08",
       "published_by": "PAGASA-DOST"
     },
     {
-      "identifier": "ad42521e-77a1-4323-9ef1-89e34cd4bf07",
-      "severity": "MODERATE",
+      "identifier": "76ee3028-fc47-4dbf-924e-6c78db91745f",
+      "severity": "FINAL",
       "areas": [
         "Albay",
         "Camarines Norte",
@@ -37,25 +37,10 @@
         "Masbate",
         "Sorsogon"
       ],
-      "message": "Under present weather conditions, At 3:00 AM today, the Low Pressure Area (LPA) was estimated based on all available data at 285 km West of Puerto Princesa City, Palawan (10.2\u00b0N, 116.2\u00b0E). Easterlies affecting the rest of the country.  \nThe 12-hour rainfall forecast is light to occasional rains or thunderstorms.  \nWATERCOURSES LIKELY TO BE AFFECTED :  \n\n + **Albay** - Rivers and its tributaries particularly Guinale and Upper Donsol.  \n + **Camarines Norte** - Rivers and its tributaries particularly Labo and Daet Basud.  \n + **Camarines Sur** - Rivers and its tributaries particularly Lower Kilbay Catabangan, Ragay, Tinalmud, Tambang and Lagonoy.  \n + **Masbate** - Rivers and its tributaries particularly Lanang, Mapayawan, Mandaon, Asid, Malbug, Guiom, Nainday, Daraga, Nauco (Aguada) and Baleno.  \n + **Sorsogon** - Rivers and its tributaries particularly Lower Donsol, Ogod, Putiao, Cadacan, Banuang-Daan, Fabrica (Tugbugan) and Matnog.  \n + **Catanduanes** - Rivers and its tributaries particularly Cabuyan, Bato and Pajo.  \n",
-      "instruction": "People living near the mountain slopes and in the low lying areas of the above mentioned river systems and the **Local Disaster Risk Reduction and Management Councils** concerned still advised to take necessary precautionary measures.",
-      "issued_at": "2026-12-05 05:06:04",
-      "valid_until": "2026-12-05 17:06:04",
-      "published_by": "PAGASA-DOST"
-    },
-    {
-      "identifier": "92efbcf5-c5e0-4671-a546-fb245a3da1c2",
-      "severity": "MODERATE",
-      "areas": [
-        "Palawan"
-      ],
-      "all_areas": [
-        "Palawan"
-      ],
-      "message": "Under present weather conditions, At 3:00 AM today, the Low Pressure Area (LPA) was estimated based on all available data at 285 km West of Puerto Princesa City, Palawan (10.2\u00b0N, 116.2\u00b0E). Easterlies affecting the rest of the country.  \nThe 12-hour rainfall forecast is light to  moderate rains and thunderstorms.  \nWATERCOURSES STILL LIKELY TO BE AFFECTED :  \n\n + **Palawan** - Rivers and its tributaries particularly Abongan, Lian, Barbakan, Rizal, Caramay, Langogan, Babuyan, Bacungan, Iwahig Penal, Inagauan, Aborlan, Malatgao, Apurauan, Baton-Baton, Aramaywan, Ihawig, Panitian, Pulot, Lamakan, Kinlugan, Eraan, Tiga Plan, Malabangan, Ilog, Bansang, Conduaga, Culasian, Iwahig (Brookes), Okayan, Canipaan and Busuanga, Coron.  \n",
-      "instruction": "People living near the mountain slopes and in the low lying areas of the above mentioned river systems and the **Local Disaster Risk Reduction and Management Councils** concerned still advised to take necessary precautionary measures.",
-      "issued_at": "2026-12-05 04:54:52",
-      "valid_until": "2026-12-05 16:54:52",
+      "message": "Under present weather conditions, Easterlies affecting the country.  \nThe 12-hour rainfall forecast is Light rains.  \nWATERCOURSES NO LONGER TO BE AFFECTED :  \n\n + **Albay** - Rivers and its tributaries particularly Guinale and Upper Donsol.  \n + **Camarines Norte** - Rivers and its tributaries particularly Labo and Daet Basud.  \n + **Camarines Sur** - Rivers and its tributaries particularly Lower Kilbay Catabangan, Ragay, Tinalmud, Tambang and Lagonoy.  \n + **Masbate** - Rivers and its tributaries particularly Lanang, Mapayawan, Mandaon, Asid, Malbug, Guiom, Nainday, Daraga, Nauco (Aguada) and Baleno.  \n + **Sorsogon** - Rivers and its tributaries particularly Lower Donsol, Ogod, Putiao, Cadacan, Banuang-Daan, Fabrica (Tugbugan) and Matnog.  \n + **Catanduanes** - Rivers and its tributaries particularly Cabuyan, Bato and Pajo.  \n",
+      "instruction": "With this development and unless significant rain occurs, this is the final general flood advisory for this event.",
+      "issued_at": "2026-12-05 16:49:35",
+      "valid_until": "2026-12-06 04:49:35",
       "published_by": "PAGASA-DOST"
     }
   ]
