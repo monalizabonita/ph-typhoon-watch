@@ -1,10 +1,5 @@
 [
   {
-    "date": "2026-09-24",
-    "active": true,
-    "message": "QUEENIE MAINTAINS ITS STRENGTH AS IT MOVES NORTHWESTWARD OVER THE PHILIPPINE SEA EAST OF NORTHERN LUZON."
-  },
-  {
     "date": "2026-09-25",
     "active": true,
     "message": "QUEENIE SLIGHTLY INTENSIFIES AS IT CONTINUES TO MOVE WEST NORTHWESTWARD OVER THE PHILIPPINE SEA."
@@ -446,6 +441,11 @@
   },
   {
     "date": "2026-12-22",
+    "active": false,
+    "message": "No Active Tropical Cyclone within the Philippine Area of Responsibility"
+  },
+  {
+    "date": "2026-12-23",
     "active": false,
     "message": "No Active Tropical Cyclone within the Philippine Area of Responsibility"
   }
